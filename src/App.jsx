@@ -5,7 +5,6 @@ import About from './components/About';
 import CreativeMedia from './components/CreativeMedia';
 import Yoga from './components/Yoga';
 import Achievements from './components/Achievements';
-import Timeline from './components/Timeline';
 import Portfolio from './components/Portfolio';
 import WhyMe from './components/WhyMe';
 import Testimonials from './components/Testimonials';
@@ -113,7 +112,6 @@ export default function App() {
       <CreativeMedia />
       <Yoga />
       <Achievements />
-      <Timeline />
       <Portfolio />
       <WhyMe />
       <Testimonials />

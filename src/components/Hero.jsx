@@ -41,7 +41,6 @@ export default function Hero() {
         <div className="hero-buttons">
           <a href="#portfolio" className="btn btn-primary">Explore Portfolio</a>
           <a href="#contact" className="btn btn-outline">Book a Consultation</a>
-          <a href="#contact" className="btn btn-outline">Contact Me</a>
         </div>
       </div>
     </section>

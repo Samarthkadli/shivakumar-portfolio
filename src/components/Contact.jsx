@@ -75,10 +75,12 @@ export default function Contact() {
                 <a href="https://www.linkedin.com/in/shivakumar270" target="_blank" rel="noopener noreferrer">linkedin.com/in/shivakumar270</a>
               </div>
             </div>
-            <div className="contact-buttons">
-              <a href="https://wa.me/917259862141" className="btn btn-primary" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>
-              <a href="tel:+917259862141" className="btn btn-outline">📞 Call Now</a>
-              <a href="https://www.linkedin.com/in/shivakumar270" className="btn btn-outline" target="_blank" rel="noopener noreferrer">🔗 LinkedIn</a>
+            <div className="contact-card glass">
+              <div className="icon">✉️</div>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:shivakumar270@gmail.com">shivakumar270@gmail.com</a>
+              </div>
             </div>
           </div>
         </div>
